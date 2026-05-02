@@ -1,0 +1,30 @@
+{
+    "students": [
+        {
+            "name": "Alice",
+            "age": 20,
+            "courses": [
+                "Math",
+                "Physics"
+            ]
+        },
+        {
+            "name": "Bob",
+            "age": 19,
+            "courses": [
+                "Chemistry",
+                "Biology"
+            ]
+        },
+        {
+            "name": "Charlie",
+            "age": 21,
+            "courses": [
+                "Math",
+                "Computer Science"
+            ]
+        }
+    ],
+    "school": "Python University",
+    "year": 2024
+}
